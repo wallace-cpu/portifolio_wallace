@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wallace Jorge — Desenvolvedor Frontend | HTML, CSS, JavaScript">
+    <meta name="author" content="Wallace Jorge">
+    <meta property="og:title" content="Wallace Jorge | Frontend Developer">
+    <meta property="og:description"
+        content="Portfólio de Wallace Jorge, desenvolvedor Frontend focado em HTML, CSS e JavaScript.">
+    <link rel="stylesheet" href="style.css">
+    <title>Wallace Jorge | Frontend Developer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <canvas id="bg"></canvas>
+    <div class="scan-line"></div>
+
+    <nav>
+        <div class="nav-logo">W.Jorge</div>
+        <div class="nav-links">
+            <a href="#about">Sistema</a>
+            <a href="#skills">Stack</a>
+            <a href="#projects">Projetos</a>
+            <a href="#contact">Contato</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header>
+        <div class="wrapper">
+            <div class="hero">
+                <div class="status"><span class="status-dot"></span> Disponível para contratação</div>
+                <div class="glitch-wrap">
+                    <div class="hero-title" data-text="Wallace Jorge">Wallace Jorge</div>
+                </div>
+                <div class="hero-subtitle" id="typewriter"></div>
+                <div class="hero-role">Desenvolvedor <span>Frontend</span> · UI Engineer<span
+                        class="type-cursor"></span></div>
+                <div class="stats-bar">
+                    <div class="stat"><span class="stat-num" data-count="72">0</span><span
+                            class="stat-label">Repositórios</span></div>
+                    <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Anos
+                            Coding</span></div>
+                    <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label">%
+                            Dedicação</span></div>
+                </div>
+                <div class="cta-row">
+                    <a href="https://github.com/wallace-cpu" target="_blank" rel="noopener" class="btn btn-primary">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                        </svg>
+                        GitHub Profile
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        Contato
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="wrapper">
+            <div class="section-header fade-up">
+                <span class="section-tag">// 01 · Sistema</span>
+                <div class="section-line"></div>
+                <span class="section-num">SYS.001</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-text fade-up">
+                    <p>Olá! Sou <strong>Wallace Jorge</strong>, desenvolvedor Frontend apaixonado por criar interfaces
+                        modernas, responsivas e com experiências de usuário impactantes.</p>
+                    <p>Atualmente estudando na <strong>EBAC (Escola Britânica de Artes Criativas)</strong>, com foco em
+                        <strong>HTML, CSS e JavaScript</strong>. Tenho <strong>72 repositórios</strong> no GitHub
+                        documentando minha jornada de aprendizado.</p>
+                    <p>Busco minha <strong>primeira oportunidade</strong> no mercado tech para transformar código em
+                        soluções reais e impactantes.</p>
+                </div>
+                <div class="terminal fade-up">
+                    <div class="terminal-top">
+                        <div class="dot dot-r"></div>
+                        <div class="dot dot-y"></div>
+                        <div class="dot dot-g"></div>
+                        <span class="terminal-title">bash — profile.json</span>
+                    </div>
+                    <div>
+                        <div><span class="t-muted">$</span> <span class="t-green">whoami</span></div>
+                        <div><span class="t-cyan">wallace_jorge</span></div>
+                        <br>
+                        <div><span class="t-muted">$</span> <span class="t-green">cat</span> profile.json</div>
+                        <div><span class="t-muted">{</span></div>
+                        <div>&nbsp;&nbsp;<span class="t-purple">"role"</span>: <span class="t-yellow">"Frontend
+                                Dev"</span>,</div>
+                        <div>&nbsp;&nbsp;<span class="t-purple">"status"</span>: <span
+                                class="t-yellow">"open_to_work"</span>,</div>
+                        <div>&nbsp;&nbsp;<span class="t-purple">"repos"</span>: <span class="t-cyan">72</span>,</div>
+                        <div>&nbsp;&nbsp;<span class="t-purple">"escola"</span>: <span class="t-yellow">"EBAC", Devclub</span>,
+                        </div>
+                        <div>&nbsp;&nbsp;<span class="t-purple">"base"</span>: <span class="t-yellow">"Brasil
+                                🇧🇷"</span>,</div>
+                        <div>&nbsp;&nbsp;<span class="t-purple">"github"</span>: <span
+                                class="t-cyan">"@wallace-cpu"</span></div>
+                        <div><span class="t-muted">}</span></div>
+                        <br>
+                        <div><span class="t-muted">$</span> <span class="t-green">echo</span> <span
+                                class="t-yellow">"Pronto p/ o próximo nível"</span></div>
+                        <div class="t-cyan">Pronto p/ o próximo nível<span class="type-cursor"
+                                style="background:var(--neon);width:8px"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="wrapper">
+            <div class="section-header fade-up">
+                <span class="section-tag">// 02 · Stack Tecnológico</span>
+                <div class="section-line"></div>
+                <span class="section-num">SYS.002</span>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">◈</div>
+                    <div class="skill-name">HTML5</div>
+                    <div class="skill-desc">Semântica, acessibilidade e estruturas modernas para a web</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="88%"></div>
+                    </div>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">◉</div>
+                    <div class="skill-name">CSS3</div>
+                    <div class="skill-desc">Flexbox, Grid, animações, responsividade e design systems</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="85%"></div>
+                    </div>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">⬡</div>
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-desc">ES6+, DOM manipulation, lógica e interatividade</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="60%"></div>
+                    </div>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">▣</div>
+                    <div class="skill-name">UI/UX Design</div>
+                    <div class="skill-desc">Prototipagem, layouts intuitivos e experiência do usuário</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="70%"></div>
+                    </div>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">◎</div>
+                    <div class="skill-name">Git & GitHub</div>
+                    <div class="skill-desc">Versionamento, controle de projetos e colaboração</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="75%"></div>
+                    </div>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">⬢</div>
+                    <div class="skill-name">Responsive Web</div>
+                    <div class="skill-desc">Mobile-first, media queries e layouts adaptáveis</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="82%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="wrapper">
+            <div class="section-header fade-up">
+                <span class="section-tag">// 03 · Projetos em Deploy</span>
+                <div class="section-line"></div>
+                <span class="section-num">SYS.003</span>
+            </div>
+            <div class="projects-grid">
+                <a href="https://github.com/wallace-cpu/-curso_ebac_frontend" target="_blank" rel="noopener"
+                    class="project-card fade-up">
+                    <div class="project-header">
+                        <span class="project-id">#001</span>
+                        <span class="project-lang lang-other">EBAC</span>
+                    </div>
+                    <div class="project-name">Curso EBAC Frontend</div>
+                    <div class="project-desc">Repositório central do curso de Frontend, consolidando módulos completos
+                        de HTML, CSS e JS da escola britânica.</div>
+                    <span class="project-link">
+                        Ver projeto
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </span>
+                </a>
+                <a href="https://github.com/wallace-cpu/ebac_projeto_css" target="_blank" rel="noopener"
+                    class="project-card fade-up">
+                    <div class="project-header">
+                        <span class="project-id">#002</span>
+                        <span class="project-lang lang-css">CSS</span>
+                    </div>
+                    <div class="project-name">Projeto CSS EBAC</div>
+                    <div class="project-desc">Projeto completo com foco em layouts avançados, animações e técnicas
+                        modernas de estilização CSS.</div>
+                    <span class="project-link">
+                        Ver projeto
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </span>
+                </a>
+                <a href="https://github.com/wallace-cpu/noticias_css" target="_blank" rel="noopener"
+                    class="project-card fade-up">
+                    <div class="project-header">
+                        <span class="project-id">#003</span>
+                        <span class="project-lang lang-html">HTML</span>
+                    </div>
+                    <div class="project-name">Portal de Notícias</div>
+                    <div class="project-desc">Layout de portal de notícias com estrutura semântica, grid responsivo e
+                        hierarquia visual de conteúdo.</div>
+                    <span class="project-link">
+                        Ver projeto
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </span>
+                </a>
+                <a href="https://github.com/wallace-cpu/form" target="_blank" rel="noopener"
+                    class="project-card fade-up">
+                    <div class="project-header">
+                        <span class="project-id">#004</span>
+                        <span class="project-lang lang-html">HTML</span>
+                    </div>
+                    <div class="project-name">Formulários Web</div>
+                    <div class="project-desc">Coleção de formulários interativos com validação, UX otimizada e
+                        acessibilidade.</div>
+                    <span class="project-link">
+                        Ver projeto
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </span>
+                </a>
+                <a href="https://github.com/wallace-cpu/exercicio_css" target="_blank" rel="noopener"
+                    class="project-card fade-up">
+                    <div class="project-header">
+                        <span class="project-id">#005</span>
+                        <span class="project-lang lang-css">CSS</span>
+                    </div>
+                    <div class="project-name">Exercícios CSS</div>
+                    <div class="project-desc">Série de exercícios práticos explorando seletores, pseudo-elementos,
+                        transições e técnicas de layout.</div>
+                    <span class="project-link">
+                        Ver projeto
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </span>
+                </a>
+                <a href="https://github.com/wallace-cpu/form_ebac" target="_blank" rel="noopener"
+                    class="project-card fade-up">
+                    <div class="project-header">
+                        <span class="project-id">#006</span>
+                        <span class="project-lang lang-css">CSS</span>
+                    </div>
+                    <div class="project-name">Form EBAC</div>
+                    <div class="project-desc">Formulário de alta fidelidade desenvolvido como projeto avaliativo da EBAC
+                        com design profissional.</div>
+                    <span class="project-link">
+                        Ver projeto
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+            <div class="all-repos fade-up">
+                <a href="https://github.com/wallace-cpu?tab=repositories" target="_blank" rel="noopener"
+                    class="btn btn-primary">
+                    Ver todos os 72 repositórios →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="wrapper">
+            <div class="section-header fade-up">
+                <span class="section-tag">// 04 · Contato</span>
+                <div class="section-line"></div>
+                <span class="section-num">SYS.004</span>
+            </div>
+            <div class="contact-box fade-up">
+                <div class="contact-title">Vamos Trabalhar Juntos?</div>
+                <div class="contact-sub">Estou pronto para minha primeira oportunidade como desenvolvedor
+                    Frontend.<br>Entre em contato e vamos construir algo incrível.</div>
+                <div class="contact-links">
+                    <a href="https://github.com/wallace-cpu" target="_blank" rel="noopener" class="contact-link">⬡
+                        GitHub</a>
+                    <a href="mailto:wallacej46@gmail.com" class="contact-link">◎ Email</a>
+                    <a href="https://linkedin.com/in/wallace-jorge" target="_blank" rel="noopener" class="contact-link">◈
+                        LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrapper">
+            © 2026 <span style="color:var(--neon)">Wallace Jorge</span> · wallace-cpu · Feito com <span
+                style="color:var(--neon3)">♥</span> e muito CSS
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
